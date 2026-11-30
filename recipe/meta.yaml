@@ -1,4 +1,4 @@
-{% set version = "0.6.2" %}
+{% set version = "0.7.0" %}
 {% set posix = 'm2-' if win else '' %}
 
 package:
@@ -9,7 +9,7 @@ source:
   url:
     - {{ cran_mirror }}/src/contrib/ECOSolveR_{{ version }}.tar.gz
     - {{ cran_mirror }}/src/contrib/Archive/ECOSolveR/ECOSolveR_{{ version }}.tar.gz
-  sha256: 4c49b9cf54ea3bf0ac309229b4fc02d832c29de56a263b6d2a454e03976ec547
+  sha256: c707a3151f3faaa78643ee2700de2713139688b4548e026909ebc2135834f191
 
 build:
   number: 0
