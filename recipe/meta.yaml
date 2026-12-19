@@ -3,7 +3,7 @@
 
 package:
   name: r-ecosolver
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 3b5a52e6c81404f53fe779714c24e602885152691a826e78bf38a470677e0a75
 
 build:
-  number: 0
+  number: 1
   rpaths:
     - lib/R/lib/
     - lib/
